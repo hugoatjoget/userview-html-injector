@@ -1,0 +1,23 @@
+[
+  {
+    "title": "@@org.joget.marketplace.PrependHtmlUiHtmlInjector.title@@",
+    "properties": [
+      {
+        "name": "customHtml",
+        "label": "@@org.joget.marketplace.PrependHtmlUiHtmlInjector.html@@",
+        "type": "codeeditor"
+      },
+      {
+            "name": "isIncludeForAjaxThemePageSwitching",
+            "label": "@@org.joget.marketplace.isIncludeForAjaxThemePageSwitching@@",
+            "type": "checkbox",
+            "options": [
+                {
+                    "value": "true",
+                    "label": ""
+                }
+            ]
+        }
+    ]
+  }
+]
